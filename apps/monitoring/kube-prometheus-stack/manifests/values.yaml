@@ -1,5 +1,7 @@
 grafana:
   enabled: true
+  image:
+    tag: "12.4.17"
   adminPassword: prom-operator
   resources:
     requests:
