@@ -10,7 +10,7 @@ spec:
   sources:
     - repoURL: https://pkgs.tailscale.com/helmcharts
       chart: tailscale-operator
-      targetRevision: 1.92.5
+      targetRevision: 1.104.7
       helm:
         releaseName: tailscale-operator
     - repoURL: https://github.com/a-takamin/ouchi-k8s.git
