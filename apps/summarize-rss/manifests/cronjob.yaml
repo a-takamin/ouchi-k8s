@@ -11,7 +11,7 @@ spec:
         spec:
           containers:
           - name: summarize-rss
-            image: ghcr.io/a-takamin/summarize-rss:20261206045048-ef6fbe0
+            image: ghcr.io/a-takamin/summarize-rss:20261209172332-7de0a2e
             envFrom:
             - secretRef:
                 name: summarize-rss-secret
